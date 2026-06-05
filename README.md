@@ -4,6 +4,10 @@ A deep learning-based pest classification system built using **MobileNetV2 Trans
 
 This project classifies agricultural pests into 12 categories using image data and provides detailed performance analysis through confusion matrices, per-class accuracy metrics, and evaluation reports.
 
+Google Colab :
+https://colab.research.google.com/drive/1LYL3KEahlLnBfpm2RLL7eowhQgZ-0ouj?usp=drive_link
+
+
 ---
 
 ## 📌 Project Overview
